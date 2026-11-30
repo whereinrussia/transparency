@@ -18,6 +18,15 @@
    "kid": "JXTT3FA6K23r1uvsUFkB-F9o4c_Z0D8udP3DMFeIPo0",
    "prev": "5031089f0ad32ae52b51e9b7b7bbac0b85a07bb55e5f90f351313bd34cfc0a25",
    "file": "checkpoints/2026/2026-11-28.json"
+  },
+  {
+   "day": "2026-11-29",
+   "size": 10,
+   "root": "7da556cc1f15a2e1c9bfc679e16c8d34b8537970cf097edb936a34193d0743a5",
+   "digest": "fce5d9d3b9ba311862e7f825e6dcb667d686b3e3c9604e864f1a90e0309ce8b8",
+   "kid": "JXTT3FA6K23r1uvsUFkB-F9o4c_Z0D8udP3DMFeIPo0",
+   "prev": "f70f88cf3689d51140c930eaf90683e7c038ad2f2b6c5a13589d2c5c250bab54",
+   "file": "checkpoints/2026/2026-11-29.json"
   }
  ]
 }
