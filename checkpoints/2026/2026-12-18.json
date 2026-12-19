@@ -1,0 +1,19 @@
+{
+ "kind": "wir.transparency-checkpoint",
+ "v": 1,
+ "log": "https://whereinrussia.com/api/transparency",
+ "day": "2026-12-18",
+ "size": 10,
+ "root": "84bb49cc8234e85db7030403e2cc9e2e463b7aa822f4764b9b0a208e63d048ed",
+ "prev": {
+  "day": "2026-12-17",
+  "digest": "a4e511b90d5cd3995b83b1088fec6e1edf9b077354ff7ac81d9c8a4d48b28dc8"
+ },
+ "createdAt": "2026-12-19T03:17:18.239Z",
+ "signed": {
+  "alg": "EdDSA",
+  "kid": "JXTT3FA6K23r1uvsUFkB-F9o4c_Z0D8udP3DMFeIPo0"
+ },
+ "signature": "SIEovDYNi0wQGQelSEmX6drmCScoPc4ytj77Hfos2IwHTGTr8bl6dpqd4US3SKCkTOqhurNZHXVPa4zSO1KZBA",
+ "digest": "94e42cbdc1452267d9fe89c999954fd32c9faaab0dcde3cd5c7b54516cddf92e"
+}
