@@ -180,6 +180,15 @@
    "kid": "JXTT3FA6K23r1uvsUFkB-F9o4c_Z0D8udP3DMFeIPo0",
    "prev": "a4e511b90d5cd3995b83b1088fec6e1edf9b077354ff7ac81d9c8a4d48b28dc8",
    "file": "checkpoints/2026/2026-12-18.json"
+  },
+  {
+   "day": "2026-12-19",
+   "size": 10,
+   "root": "ca55f5b3a8d32726e9b418eaca98125f10f609cbe6bbcbddb8e3fdb9c296c20e",
+   "digest": "f0b61411ca7e35db6ce23e11a3e9dee503597e54d751acc815746855723e3ab3",
+   "kid": "JXTT3FA6K23r1uvsUFkB-F9o4c_Z0D8udP3DMFeIPo0",
+   "prev": "94e42cbdc1452267d9fe89c999954fd32c9faaab0dcde3cd5c7b54516cddf92e",
+   "file": "checkpoints/2026/2026-12-19.json"
   }
  ]
 }
