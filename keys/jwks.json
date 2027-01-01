@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-31T12:42:43.926Z",
+ "retrieved": "2027-01-01T13:10:33.116Z",
  "source": "https://whereinrussia.com/.well-known/jwks.json",
  "keys": [
   {
@@ -9,8 +9,18 @@
    "alg": "EdDSA",
    "use": "sig",
    "kid": "JXTT3FA6K23r1uvsUFkB-F9o4c_Z0D8udP3DMFeIPo0",
-   "status": "current",
+   "status": "retired",
    "first_seen": "2026-11-27T05:47:59.241Z"
+  },
+  {
+   "kty": "OKP",
+   "crv": "Ed25519",
+   "x": "pEZZKkYlILzKJ-vpPiXEv9mP9jJmOaVGVFPRnxfc-bc",
+   "alg": "EdDSA",
+   "use": "sig",
+   "kid": "YRi0zEhbL9VsSvDG4FMoP9sWZb6EV-euEZ8LmST9Zus",
+   "status": "current",
+   "first_seen": "2027-01-01T12:56:42.167Z"
   }
  ]
 }
