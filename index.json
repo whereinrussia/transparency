@@ -297,6 +297,15 @@
    "kid": "JXTT3FA6K23r1uvsUFkB-F9o4c_Z0D8udP3DMFeIPo0",
    "prev": "d722b1fa9a85bf6436cf57e3e2c74dc153422f0b8a7c886289e8ed4419a998a0",
    "file": "checkpoints/2026/2026-12-31.json"
+  },
+  {
+   "day": "2027-01-01",
+   "size": 18,
+   "root": "319cfd28e5502d8c734fdf70b26cf82a219c4b9346733edf1b6c488f8fccc682",
+   "digest": "8eb2a1128aba876c1e702743145b630828f749c6e94e9e1aef51ca77ae57a94e",
+   "kid": "YRi0zEhbL9VsSvDG4FMoP9sWZb6EV-euEZ8LmST9Zus",
+   "prev": "e2005854c94ae0961cc0582708c1b43a2d06f4a75b3b32dbe9afd5820e5fc489",
+   "file": "checkpoints/2027/2027-01-01.json"
   }
  ]
 }
